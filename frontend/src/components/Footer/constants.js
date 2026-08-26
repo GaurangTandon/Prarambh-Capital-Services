@@ -1,5 +1,5 @@
 const contact = {
-  email: "aarnikcapital@gmail.com",
+  email: "hello@aarnikcapital.com",
   phone: "(+91) 8604885599",
 };
 
